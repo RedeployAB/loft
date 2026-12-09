@@ -9,6 +9,6 @@
     "test": "node --test --test-concurrency=1"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   }
 }
