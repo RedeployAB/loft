@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.10](https://github.com/RedeployAB/loft/compare/v0.1.9...v0.1.10) (2026-12-22)
+
+
+### Build
+
+* **deps-dev:** Bump vite from 6.4.3 to 6.4.6 in /web ([#28](https://github.com/RedeployAB/loft/issues/28)) ([eb5036c](https://github.com/RedeployAB/loft/commit/eb5036c70b4bf0b202a77ee3e469a0d966de116f))
+
 ## [0.1.9](https://github.com/RedeployAB/loft/compare/v0.1.8...v0.1.9) (2026-09-21)
 
 
